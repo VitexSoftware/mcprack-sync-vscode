@@ -27,6 +27,15 @@ path if that file already exists and the stable one does not).
 Merges the `servers` key (VS Code / Copilot shape). Local-only servers are
 preserved unless you pass `--replace`.
 
+## Agent Skills
+
+`sync` also writes the skills you selected in mcprack into `~/.copilot/skills`.
+A skill directory you made yourself is never overwritten or removed; only the
+skills mcprack put there are. Skip skills with `sync --no-skills`.
+
+Scripts inside skills are programs your agent may run, so they are synced only
+after `mcprack-sync-vscode configure --allow-skill-scripts` on that machine.
+
 ## Timer
 
 ```bash

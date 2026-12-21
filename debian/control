@@ -19,7 +19,7 @@ Architecture: all
 Depends:
  ${misc:Depends},
  ${python3:Depends},
- python3-mcprack-client,
+ python3-mcprack-client (>= 1.6.0),
 Description: keep VS Code Copilot MCP config in sync with mcprack
  Fetches the user's selected MCP servers from a mcprack instance and merges
  them into VS Code's User/mcp.json (servers key). Includes an optional

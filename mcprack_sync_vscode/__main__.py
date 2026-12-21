@@ -4,7 +4,7 @@ import sys
 
 from mcprack_client.cli import run_cli
 
-from .paths import vscode_config_path
+from .paths import vscode_config_path, vscode_skills_dir
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -16,6 +16,7 @@ def main(argv: list[str] | None = None) -> int:
         servers_key="servers",
         resolve_config_path=vscode_config_path,
         argv=argv,
+        resolve_skills_dir=vscode_skills_dir,
     )
 
 

@@ -39,3 +39,8 @@ def vscode_config_path() -> Path:
         if path.is_file():
             return path
     return candidates[0]
+
+
+def vscode_skills_dir() -> Path:
+    """Copilot's personal skills."""
+    return _home() / ".copilot" / "skills"
